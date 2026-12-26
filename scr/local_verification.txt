@@ -1,0 +1,13 @@
+$ git remote -v
+origin	https://github.com/alirezaservatigargari/Remote-Repository-Demo.git (fetch)
+origin	https://github.com/alirezaservatigargari/Remote-Repository-Demo.git (push)
+
+$ git log --oneline --decorate
+e15ac1c (HEAD -> main) Add local project update
+e7e4725 Initial project setup
+
+$ git status -sb
+## main
+?? COMPLETE_REMOTE_STEPS.txt
+?? README.txt
+?? scr/

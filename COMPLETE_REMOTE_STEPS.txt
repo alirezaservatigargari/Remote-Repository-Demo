@@ -1,0 +1,45 @@
+COMPLETE THE REAL GITHUB REMOTE WORK
+
+Open Git Bash in this project folder and run:
+
+1) Verify the configured remote:
+   git remote -v
+
+2) Push the local main branch to GitHub (authenticate when prompted):
+   git push -u origin main
+
+3) Open the GitHub repository in your browser:
+   https://github.com/alirezaservatigargari/Remote-Repository-Demo
+   Open project.txt, click Edit (pencil), append this exact line:
+   This line was added remotely.
+   Commit the change directly to main with message:
+   Add remote project update
+
+4) Back in Git Bash, fetch without merging:
+   git fetch origin
+
+5) Inspect the difference between local main and remote-tracking main:
+   git status -sb
+   git log --oneline --decorate --all -5
+   git diff main..origin/main
+   At this point, the remote commit is fetched but not integrated into local main.
+
+6) Apply the remote update to local main:
+   git pull --ff-only origin main
+
+7) Verify the final file and synchronization:
+   cat project.txt
+   git status -sb
+   git log --oneline --decorate -5
+
+Expected final project.txt:
+Remote repository demo project
+Initial version
+This line was added locally.
+This line was added remotely.
+
+Expected final state: main is up to date with origin/main and working tree is clean.
+
+IMPORTANT: Capture actual screenshots from your own Git Bash and GitHub browser
+for the push, GitHub-side edit, fetch (before pull), diff/status, pull, and final
+verification. Save them in scr/ before submitting the completed package.
